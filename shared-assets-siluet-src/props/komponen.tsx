@@ -1538,7 +1538,7 @@ export const BukuRegister: React.FC<XY & {namaTampil?: number; text?: string}> =
         </clipPath>
         <text x="14" y={-H / 2 + 0.725 * H} fontFamily="Arial" fontStyle="italic"
           fontWeight="800" fontSize="30" letterSpacing="0" fill="#160f06"
-          clipPath={`url(#${clipId})`}>{text}</text>
+          textLength={nameW} lengthAdjust="spacingAndGlyphs" clipPath={`url(#${clipId})`}>{text}</text>
         <path d={`M14 ${-H / 2 + 0.755 * H} H${14 + nameW * Math.min(1, namaTampil)}`}
           stroke="rgba(22,15,6,0.65)" strokeWidth="4" />
       </g>)}
