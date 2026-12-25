@@ -1501,7 +1501,7 @@ export const BukuRegister: React.FC<XY & {namaTampil?: number; text?: string}> =
 ({x, y = GROUND, s = 1, flip, namaTampil = 0, text = 'DAMAR'}) => {
   const W = 0.78 * PPM, H = 0.54 * PPM;
   const rows = [0.16, 0.30, 0.44, 0.58, 0.72];
-  const nameW = Math.min(0.30 * PPM, text.length * 34);
+  const nameW = Math.min(0.36 * PPM, text.length * 40);
   const clipId = `buku${React.useId().replace(/[^a-zA-Z0-9]/g, '')}`;
   return (
     <g transform={wrap(x, y, s, flip)}>
@@ -1537,7 +1537,7 @@ export const BukuRegister: React.FC<XY & {namaTampil?: number; text?: string}> =
           <rect x="30" y={-H / 2 + 0.60 * H} width={nameW * Math.min(1, namaTampil)} height={0.20 * H} />
         </clipPath>
         <text x="34" y={-H / 2 + 0.725 * H} fontFamily="Arial" fontStyle="italic"
-          fontWeight="800" fontSize="52" letterSpacing="5" fill="#160f06"
+          fontWeight="800" fontSize="44" letterSpacing="2" fill="#160f06"
           clipPath={`url(#${clipId})`}>{text}</text>
         <path d={`M34 ${-H / 2 + 0.755 * H} H${34 + nameW * Math.min(1, namaTampil)}`}
           stroke="rgba(22,15,6,0.65)" strokeWidth="4" />
@@ -1551,7 +1551,7 @@ export const BukuRegister: React.FC<XY & {namaTampil?: number; text?: string}> =
 /* Papan nama pasien di kaki ranjang/dinding. Origin tengah papan. */
 export const PapanNamaPasien: React.FC<XY & {text?: string; sub?: string}> =
 ({x, y = GROUND, s = 1, flip, text = 'DAMAR', sub}) => {
-  const W = 0.66 * PPM, H = 0.26 * PPM;
+  const W = 0.82 * PPM, H = 0.30 * PPM;
   return (
     <g transform={wrap(x, y, s, flip)}>
       <rect x={-W / 2} y={-H / 2} width={W} height={H} rx="12" fill="#0a0d1e"
@@ -1559,7 +1559,7 @@ export const PapanNamaPasien: React.FC<XY & {text?: string; sub?: string}> =
       <rect x={-W / 2 + 14} y={-H / 2 + 14} width={W - 28} height={H - 28} rx="8"
         fill={CREAM} opacity="0.9" />
       <text x="0" y={sub ? -6 : 15} textAnchor="middle" fontFamily="Arial" fontWeight="800"
-        fontSize={Math.min(42, (W - 80) / Math.max(4, text.length * 0.72))}
+        fontSize={Math.min(54, (W - 90) / Math.max(4, text.length * 0.72))}
         letterSpacing="6" fill="#160f06">{text}</text>
       {sub && <text x="0" y={H / 2 - 24} textAnchor="middle" fontFamily="Arial" fontWeight="700"
         fontSize="21" letterSpacing="3" fill="rgba(40,30,18,0.8)">{sub}</text>}
@@ -1694,13 +1694,13 @@ export const DenahGedung: React.FC<XY & {text?: string}> =
       <text x={cx} y={cy + 15} textAnchor="middle" fontFamily="Arial" fontWeight="800"
         fontSize={label.length > 3 ? 24 : 36} fill={CREAM}>{label}</text>
     </g>);
-  const ry = -0.10 * PPM, rh = 0.30 * PPM, rw = 0.20 * PPM;
+  const ry = -0.04 * PPM, rh = 0.30 * PPM, rw = 0.20 * PPM;
   return (
     <g transform={wrap(x, y, s, flip)}>
       <rect x={-W / 2} y={-H / 2} width={W} height={H} rx="14" fill="#0a0d1e"
         stroke="#39406e" strokeWidth="7" />
       <rect x={-W / 2 + 16} y={-H / 2 + 16} width={W - 32} height={H - 32} fill="#11142a" />
-      <text x="0" y={-H / 2 + 58} textAnchor="middle" fontFamily="Arial" fontWeight="800"
+      <text x="0" y={-H / 2 + 40} textAnchor="middle" fontFamily="Arial" fontWeight="800"
         fontSize="23" letterSpacing="1" fill={AMBER}>{text}</text>
       {/* koridor */}
       <rect x={-W / 2 + 34} y={0.08 * PPM} width={W - 68} height={0.13 * PPM}
