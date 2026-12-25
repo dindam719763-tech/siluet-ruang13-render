@@ -1501,7 +1501,7 @@ export const BukuRegister: React.FC<XY & {namaTampil?: number; text?: string}> =
 ({x, y = GROUND, s = 1, flip, namaTampil = 0, text = 'DAMAR'}) => {
   const W = 0.78 * PPM, H = 0.54 * PPM;
   const rows = [0.16, 0.30, 0.44, 0.58, 0.72];
-  const nameW = Math.min(0.36 * PPM, text.length * 40);
+  const nameW = Math.min(0.29 * PPM, text.length * 32);
   const clipId = `buku${React.useId().replace(/[^a-zA-Z0-9]/g, '')}`;
   return (
     <g transform={wrap(x, y, s, flip)}>
@@ -1534,12 +1534,12 @@ export const BukuRegister: React.FC<XY & {namaTampil?: number; text?: string}> =
       {/* nama baru muncul bertahap (klip melebar) */}
       {namaTampil > 0 && (<g>
         <clipPath id={clipId}>
-          <rect x="16" y={-H / 2 + 0.60 * H} width={nameW * Math.min(1, namaTampil)} height={0.20 * H} />
+          <rect x="12" y={-H / 2 + 0.60 * H} width={nameW * Math.min(1, namaTampil)} height={0.20 * H} />
         </clipPath>
-        <text x="20" y={-H / 2 + 0.725 * H} fontFamily="Arial" fontStyle="italic"
-          fontWeight="800" fontSize="38" letterSpacing="1" fill="#160f06"
+        <text x="14" y={-H / 2 + 0.725 * H} fontFamily="Arial" fontStyle="italic"
+          fontWeight="800" fontSize="30" letterSpacing="0" fill="#160f06"
           clipPath={`url(#${clipId})`}>{text}</text>
-        <path d={`M20 ${-H / 2 + 0.755 * H} H${20 + nameW * Math.min(1, namaTampil)}`}
+        <path d={`M14 ${-H / 2 + 0.755 * H} H${14 + nameW * Math.min(1, namaTampil)}`}
           stroke="rgba(22,15,6,0.65)" strokeWidth="4" />
       </g>)}
       {/* tepi halaman bawah */}
