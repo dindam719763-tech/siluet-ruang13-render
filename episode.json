@@ -1,0 +1,2279 @@
+{
+ "title": "JANGAN JAWAB BEL RUANG 13",
+ "region": "RS Cakra Husada",
+ "handle": "@siluetmalamstories",
+ "hook": "Jangan jawab bel itu",
+ "audio": "mix.wav",
+ "scenes": [
+  {
+   "background": "kebun-pohon",
+   "camera": "kamera-masuk",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 0.92,
+    "toScale": 1.02
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "pohonUtama": "tanpa",
+    "vegetasi": "tanpa",
+    "pagar": "besi",
+    "lit": 0
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 330,
+     "y": 1620,
+     "cameraScale": 0.85,
+     "pose": "berdiri",
+     "specAction": "diam-bernapas"
+    },
+    {
+     "spec": "pak-wiryo",
+     "x": 560,
+     "y": 1620,
+     "cameraScale": 0.85,
+     "pose": "berdiri",
+     "specAction": "diam-bernapas"
+    }
+   ],
+   "props": [
+    {
+     "id": "gedung-rs",
+     "x": 560,
+     "y": 1620,
+     "s": 0.82,
+     "state": {
+      "wM": 9.5,
+      "lit": 0.35,
+      "jendelaMenyala": 2,
+      "text": "RUMAH SAKIT CAKRA HUSADA"
+     }
+    },
+    {
+     "id": "gerbang-kampung",
+     "x": 300,
+     "y": 1620,
+     "s": 0.8,
+     "state": {
+      "text": "CAKRA HUSADA",
+      "wM": 4.2,
+      "lit": 0.4
+     }
+    },
+    {
+     "id": "kabut-tanah",
+     "x": 540,
+     "y": 1620,
+     "s": 1.0,
+     "state": {
+      "w": 1200,
+      "density": 0.8
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    },
+    {
+     "id": "tongkat",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 1
+    },
+    {
+     "id": "oil-lamp",
+     "x": 0,
+     "s": 0.9,
+     "attach": "tangan-jauh",
+     "attachTo": 1
+    }
+   ],
+   "threats": [],
+   "durationSec": 5.08
+  },
+  {
+   "background": "kebun-pohon",
+   "camera": "push-in",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.02,
+    "toScale": 1.12
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "pohonUtama": "tanpa",
+    "vegetasi": "tanpa",
+    "pagar": "besi",
+    "lit": 0
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 330,
+     "y": 1620,
+     "cameraScale": 1.0,
+     "pose": "berdiri",
+     "specAction": "mendongak",
+     "progressFrom": 0.15,
+     "progressTo": 0.6
+    },
+    {
+     "spec": "pak-wiryo",
+     "x": 560,
+     "y": 1620,
+     "cameraScale": 1.0,
+     "pose": "berdiri",
+     "specAction": "diam-bernapas"
+    }
+   ],
+   "props": [
+    {
+     "id": "gedung-rs",
+     "x": 560,
+     "y": 1620,
+     "s": 0.82,
+     "state": {
+      "wM": 9.5,
+      "lit": 0.35,
+      "jendelaMenyala": 2,
+      "text": "RUMAH SAKIT CAKRA HUSADA"
+     }
+    },
+    {
+     "id": "gerbang-kampung",
+     "x": 300,
+     "y": 1620,
+     "s": 0.8,
+     "state": {
+      "text": "CAKRA HUSADA",
+      "wM": 4.2,
+      "lit": 0.4
+     }
+    },
+    {
+     "id": "kabut-tanah",
+     "x": 540,
+     "y": 1620,
+     "s": 1.0,
+     "state": {
+      "w": 1200,
+      "density": 0.8
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    },
+    {
+     "id": "tongkat",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 1
+    },
+    {
+     "id": "oil-lamp",
+     "x": 0,
+     "s": 0.9,
+     "attach": "tangan-jauh",
+     "attachTo": 1
+    }
+   ],
+   "threats": [],
+   "durationSec": 7.56
+  },
+  {
+   "background": "kebun-pohon",
+   "camera": "push-in",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.12,
+    "toScale": 1.24,
+    "rackFocus": true
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "pohonUtama": "tanpa",
+    "vegetasi": "tanpa",
+    "pagar": "besi",
+    "lit": 0
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 300,
+     "y": 1620,
+     "cameraScale": 1.3,
+     "pose": "berdiri",
+     "specAction": "mendongak",
+     "actionProgress": 1
+    },
+    {
+     "spec": "pak-wiryo",
+     "x": 600,
+     "y": 1620,
+     "cameraScale": 1.3,
+     "pose": "berdiri",
+     "specAction": "menunjuk",
+     "progressFrom": 0.1,
+     "progressTo": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "gedung-rs",
+     "x": 560,
+     "y": 1620,
+     "s": 0.82,
+     "state": {
+      "wM": 9.5,
+      "lit": 0.35,
+      "jendelaMenyala": 2,
+      "text": "RUMAH SAKIT CAKRA HUSADA"
+     }
+    },
+    {
+     "id": "kabut-tanah",
+     "x": 540,
+     "y": 1620,
+     "s": 1.0,
+     "state": {
+      "w": 1200,
+      "density": 0.8
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    },
+    {
+     "id": "tongkat",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 1
+    },
+    {
+     "id": "oil-lamp",
+     "x": 0,
+     "s": 0.9,
+     "attach": "tangan-jauh",
+     "attachTo": 1
+    }
+   ],
+   "threats": [],
+   "durationSec": 6.16
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "tracking",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.0,
+    "toScale": 1.1
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": false,
+     "meja": false,
+     "foto": "tanpa",
+     "jam": false,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "tanpa"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 180,
+     "y": 1620,
+     "cameraScale": 1.18,
+     "pose": "berdiri",
+     "specAction": "jalan",
+     "xEnd": 520,
+     "moveFrom": 0.05,
+     "moveTo": 0.8
+    }
+   ],
+   "props": [
+    {
+     "id": "meja-kursi",
+     "x": 780,
+     "y": 1620,
+     "s": 1.0,
+     "state": {
+      "variant": "meja"
+     }
+    },
+    {
+     "id": "kursi-roda",
+     "x": 880,
+     "y": 1620,
+     "s": 0.95
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 7.48
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "push-in",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.1,
+    "toScale": 1.2
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": false,
+     "meja": false,
+     "foto": "tanpa",
+     "jam": false,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "tanpa"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 430,
+     "y": 1620,
+     "cameraScale": 1.18,
+     "pose": "berdiri",
+     "specAction": "menoleh-belakang",
+     "progressFrom": 0.1,
+     "progressTo": 0.55
+    }
+   ],
+   "props": [
+    {
+     "id": "denah-gedung",
+     "x": 760,
+     "y": 1010,
+     "s": 1.35
+    },
+    {
+     "id": "kursi-roda",
+     "x": 140,
+     "y": 1620,
+     "s": 0.9
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 2.69
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "push-in",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.2,
+    "toScale": 1.34
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": false,
+     "meja": false,
+     "foto": "tanpa",
+     "jam": false,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "tanpa"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 330,
+     "y": 1620,
+     "cameraScale": 1.18,
+     "pose": "berdiri",
+     "specAction": "menunjuk",
+     "progressFrom": 0.15,
+     "progressTo": 0.6
+    }
+   ],
+   "props": [
+    {
+     "id": "denah-gedung",
+     "x": 700,
+     "y": 990,
+     "s": 1.6
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 5.52
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "kamera-masuk",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.0,
+    "toScale": 1.14
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": false,
+     "meja": false,
+     "foto": "tanpa",
+     "jam": false,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "tanpa"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 360,
+     "y": 1620,
+     "cameraScale": 1.18,
+     "pose": "berdiri",
+     "specAction": "naik-tangga",
+     "xEnd": 520,
+     "yEnd": 1500,
+     "moveFrom": 0.05,
+     "moveTo": 0.7
+    }
+   ],
+   "props": [
+    {
+     "id": "tangga",
+     "x": 640,
+     "y": 1620,
+     "s": 1.15,
+     "state": {
+      "langkah": 9
+     }
+    },
+    {
+     "id": "bel-perawat",
+     "x": 820,
+     "y": 760,
+     "s": 1.15,
+     "state": {
+      "dering": 1,
+      "kabelPutus": true
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 9.3
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "push-in",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.14,
+    "toScale": 1.26,
+    "rackFocus": true
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": false,
+     "meja": false,
+     "foto": "tanpa",
+     "jam": false,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "tanpa"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 520,
+     "y": 1500,
+     "cameraScale": 1.18,
+     "pose": "berdiri",
+     "specAction": "menoleh-belakang",
+     "progressFrom": 0.1,
+     "progressTo": 0.5
+    },
+    {
+     "spec": "suster",
+     "x": 900,
+     "y": 1360,
+     "cameraScale": 1.0,
+     "pose": "berdiri",
+     "shadow": "hilang",
+     "specAction": "jalan",
+     "flip": true,
+     "xEnd": 760,
+     "moveFrom": 0.2,
+     "moveTo": 0.85
+    }
+   ],
+   "props": [
+    {
+     "id": "tangga",
+     "x": 640,
+     "y": 1620,
+     "s": 1.15,
+     "state": {
+      "langkah": 9
+     }
+    },
+    {
+     "id": "bel-perawat",
+     "x": 820,
+     "y": 760,
+     "s": 1.15,
+     "state": {
+      "dering": 0.6,
+      "kabelPutus": true
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 2.76
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "kamera-keluar",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.26,
+    "toScale": 1.08
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": false,
+     "meja": false,
+     "foto": "tanpa",
+     "jam": false,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "tanpa"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 520,
+     "y": 1500,
+     "cameraScale": 1.18,
+     "pose": "berdiri",
+     "specAction": "berhenti-mendadak",
+     "progressFrom": 0.05,
+     "progressTo": 0.4
+    },
+    {
+     "spec": "suster",
+     "x": 760,
+     "y": 1360,
+     "cameraScale": 1.05,
+     "pose": "berdiri",
+     "shadow": "hilang",
+     "specAction": "sosok-diam-menatap",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tangga",
+     "x": 640,
+     "y": 1620,
+     "s": 1.15,
+     "state": {
+      "langkah": 9
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": true,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 1.6
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "kamera-masuk",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.0,
+    "toScale": 1.16,
+    "foreground": "bingkai-pintu"
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": false,
+     "meja": false,
+     "foto": "tanpa",
+     "jam": false,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "tanpa"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 200,
+     "y": 1620,
+     "cameraScale": 1.18,
+     "pose": "berdiri",
+     "specAction": "jalan",
+     "xEnd": 470,
+     "moveFrom": 0.05,
+     "moveTo": 0.85
+    }
+   ],
+   "props": [
+    {
+     "id": "pintu-ruang",
+     "x": 150,
+     "y": 1620,
+     "s": 1.05,
+     "state": {
+      "nomor": "12",
+      "cahayaCelah": 0,
+      "berdebu": true,
+      "buka": 0
+     }
+    },
+    {
+     "id": "pintu-ruang",
+     "x": 560,
+     "y": 1620,
+     "s": 1.05,
+     "state": {
+      "nomor": "13",
+      "cahayaCelah": 1,
+      "berdebu": false,
+      "buka": 0
+     }
+    },
+    {
+     "id": "pintu-ruang",
+     "x": 950,
+     "y": 1620,
+     "s": 1.05,
+     "state": {
+      "nomor": "14",
+      "cahayaCelah": 0,
+      "berdebu": true,
+      "buka": 0
+     }
+    },
+    {
+     "id": "kunci-gantung",
+     "x": 640,
+     "y": 1080,
+     "s": 1.1
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 8.26
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "push-in",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.16,
+    "toScale": 1.3
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": false,
+     "meja": false,
+     "foto": "tanpa",
+     "jam": false,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "tanpa"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 470,
+     "y": 1620,
+     "cameraScale": 1.22,
+     "pose": "berdiri",
+     "specAction": "meraih",
+     "progressFrom": 0.2,
+     "progressTo": 0.7
+    }
+   ],
+   "props": [
+    {
+     "id": "pintu-ruang",
+     "x": 620,
+     "y": 1620,
+     "s": 1.05,
+     "state": {
+      "nomor": "13",
+      "cahayaCelah": 1,
+      "berdebu": false,
+      "buka": 0
+     }
+    },
+    {
+     "id": "pintu-ruang",
+     "x": 180,
+     "y": 1620,
+     "s": 1.05,
+     "state": {
+      "nomor": "12",
+      "cahayaCelah": 0,
+      "berdebu": true,
+      "buka": 0
+     }
+    },
+    {
+     "id": "kunci-gantung",
+     "x": 700,
+     "y": 1080,
+     "s": 1.2
+    },
+    {
+     "id": "bel-perawat",
+     "x": 920,
+     "y": 900,
+     "s": 1.15,
+     "state": {
+      "dering": 1,
+      "kabelPutus": false
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 3.93
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "kamera-keluar",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.3,
+    "toScale": 1.18
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": false,
+     "meja": false,
+     "foto": "tanpa",
+     "jam": false,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "tanpa"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 470,
+     "y": 1620,
+     "cameraScale": 1.22,
+     "pose": "berdiri",
+     "specAction": "menoleh-kanan",
+     "progressFrom": 0.05,
+     "progressTo": 0.45
+    }
+   ],
+   "props": [
+    {
+     "id": "pintu-ruang",
+     "x": 620,
+     "y": 1620,
+     "s": 1.05,
+     "state": {
+      "nomor": "13",
+      "cahayaCelah": 0,
+      "berdebu": false,
+      "buka": 0
+     },
+     "stateEnd": {
+      "cahayaCelah": 0
+     }
+    },
+    {
+     "id": "bel-perawat",
+     "x": 920,
+     "y": 900,
+     "s": 1.15,
+     "state": {
+      "dering": 0.4,
+      "kabelPutus": false
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 2.09
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "kamera-masuk",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.0,
+    "toScale": 1.14,
+    "foreground": "bingkai-pintu"
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": "besi",
+     "meja": false,
+     "foto": "tanpa",
+     "jam": true,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": true,
+     "lampu": "duduk"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 240,
+     "y": 1620,
+     "cameraScale": 1.18,
+     "pose": "berdiri",
+     "specAction": "jalan",
+     "xEnd": 430,
+     "moveFrom": 0.05,
+     "moveTo": 0.75
+    }
+   ],
+   "props": [
+    {
+     "id": "ranjang",
+     "x": 760,
+     "y": 1620,
+     "s": 1.05,
+     "state": {
+      "blanket": true
+     }
+    },
+    {
+     "id": "jam-dinding",
+     "x": 850,
+     "y": 760,
+     "s": 1.15,
+     "state": {
+      "hour": 2,
+      "minute": 13
+     }
+    },
+    {
+     "id": "tirai",
+     "x": 640,
+     "y": 1080,
+     "s": 1.1,
+     "state": {
+      "open": 0.35
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 9.17
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "push-in",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.14,
+    "toScale": 1.26
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": "besi",
+     "meja": false,
+     "foto": "tanpa",
+     "jam": true,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": true,
+     "lampu": "duduk"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 430,
+     "y": 1620,
+     "cameraScale": 1.2,
+     "pose": "berdiri",
+     "specAction": "menoleh-kanan",
+     "progressFrom": 0.15,
+     "progressTo": 0.6
+    }
+   ],
+   "props": [
+    {
+     "id": "ranjang",
+     "x": 780,
+     "y": 1620,
+     "s": 1.05,
+     "state": {
+      "blanket": true
+     }
+    },
+    {
+     "id": "tirai",
+     "x": 660,
+     "y": 1080,
+     "s": 1.1,
+     "state": {
+      "open": 0.3
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 2.19
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "push-in",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.26,
+    "toScale": 1.38,
+    "rackFocus": true
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": "besi",
+     "meja": false,
+     "foto": "tanpa",
+     "jam": true,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": true,
+     "lampu": "duduk"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 380,
+     "y": 1620,
+     "cameraScale": 1.2,
+     "pose": "berdiri",
+     "specAction": "terkejut-mundur",
+     "xEnd": 300,
+     "moveFrom": 0.3,
+     "moveTo": 0.7
+    },
+    {
+     "spec": "suster",
+     "x": 720,
+     "y": 1620,
+     "cameraScale": 1.22,
+     "pose": "berdiri",
+     "shadow": "hilang",
+     "specAction": "sosok-diam-menatap",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tirai",
+     "x": 620,
+     "y": 1080,
+     "s": 1.1,
+     "state": {
+      "open": 0.55
+     }
+    },
+    {
+     "id": "ranjang",
+     "x": 900,
+     "y": 1620,
+     "s": 1.0,
+     "state": {
+      "blanket": true
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": true,
+      "panjangM": 1.7
+     }
+    },
+    {
+     "id": "papan-catat",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 1,
+     "state": {
+      "tulisan": 0.8
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 2.99
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "kamera-masuk",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.05,
+    "toScale": 1.2
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": false,
+     "meja": false,
+     "foto": "tanpa",
+     "jam": false,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "tanpa"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 420,
+     "y": 1620,
+     "cameraScale": 1.2,
+     "pose": "berdiri",
+     "specAction": "membuka-pintu",
+     "progressFrom": 0.1,
+     "progressTo": 0.6
+    }
+   ],
+   "props": [
+    {
+     "id": "lemari",
+     "x": 740,
+     "y": 1620,
+     "s": 1.1,
+     "state": {
+      "buka": 0.85,
+      "lit": 0.5
+     }
+    },
+    {
+     "id": "buku-register",
+     "x": 600,
+     "y": 1180,
+     "s": 1.25,
+     "state": {
+      "namaTampil": 0,
+      "text": "DAMAR"
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 6.42
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "push-in",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.2,
+    "toScale": 1.36
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": false,
+     "meja": false,
+     "foto": "tanpa",
+     "jam": false,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "tanpa"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 360,
+     "y": 1620,
+     "cameraScale": 1.22,
+     "pose": "berdiri",
+     "specAction": "menunduk",
+     "progressFrom": 0.1,
+     "progressTo": 0.55
+    }
+   ],
+   "props": [
+    {
+     "id": "buku-register",
+     "x": 640,
+     "y": 1210,
+     "s": 1.45,
+     "state": {
+      "namaTampil": 0.15,
+      "text": "DAMAR"
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 4.01
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "push-in",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.36,
+    "toScale": 1.55
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": false,
+     "meja": false,
+     "foto": "tanpa",
+     "jam": false,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "tanpa"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 300,
+     "y": 1620,
+     "cameraScale": 1.22,
+     "pose": "berdiri",
+     "specAction": "berhenti-mendadak",
+     "progressFrom": 0.4,
+     "progressTo": 0.75
+    }
+   ],
+   "props": [
+    {
+     "id": "buku-register",
+     "x": 660,
+     "y": 1160,
+     "s": 1.8,
+     "state": {
+      "namaTampil": 0.1,
+      "text": "DAMAR"
+     },
+     "stateEnd": {
+      "namaTampil": 1
+     },
+     "moveFrom": 0.25,
+     "moveTo": 0.9
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": true,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 10.512
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "kamera-keluar",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.3,
+    "toScale": 1.12
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": "besi",
+     "meja": false,
+     "foto": "tanpa",
+     "jam": true,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": true,
+     "lampu": "duduk"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 340,
+     "y": 1620,
+     "cameraScale": 1.2,
+     "pose": "berdiri",
+     "specAction": "menoleh-kanan",
+     "progressFrom": 0.15,
+     "progressTo": 0.6
+    }
+   ],
+   "props": [
+    {
+     "id": "ranjang",
+     "x": 730,
+     "y": 1620,
+     "s": 1.1,
+     "state": {
+      "blanket": true
+     }
+    },
+    {
+     "id": "papan-nama-pasien",
+     "x": 730,
+     "y": 1240,
+     "s": 1.35,
+     "state": {
+      "text": "DAMAR",
+      "sub": "RUANG 13"
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": true,
+      "panjangM": 1.7
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 7.161
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "kamera-keluar",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.12,
+    "toScale": 1.0
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": "besi",
+     "meja": false,
+     "foto": "tanpa",
+     "jam": true,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": true,
+     "lampu": "duduk"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 340,
+     "y": 1620,
+     "cameraScale": 1.2,
+     "pose": "berdiri",
+     "specAction": "terkejut-mundur",
+     "xEnd": 250,
+     "moveFrom": 0.35,
+     "moveTo": 0.8
+    },
+    {
+     "spec": "suster",
+     "x": 700,
+     "y": 1620,
+     "cameraScale": 1.24,
+     "pose": "berdiri",
+     "shadow": "hilang",
+     "specAction": "jalan",
+     "flip": true,
+     "xEnd": 600,
+     "moveFrom": 0.05,
+     "moveTo": 0.6
+    }
+   ],
+   "props": [
+    {
+     "id": "tirai",
+     "x": 780,
+     "y": 1080,
+     "s": 1.1,
+     "state": {
+      "open": 0.9
+     }
+    },
+    {
+     "id": "bel-perawat",
+     "x": 150,
+     "y": 900,
+     "s": 1.15,
+     "state": {
+      "dering": 1,
+      "kabelPutus": false
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": true,
+      "panjangM": 1.7
+     }
+    },
+    {
+     "id": "papan-catat",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 1,
+     "state": {
+      "tulisan": 0.8
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 5.842
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "tracking",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.0,
+    "toScale": 1.1
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": "besi",
+     "meja": false,
+     "foto": "tanpa",
+     "jam": true,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": true,
+     "lampu": "duduk"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 250,
+     "y": 1620,
+     "cameraScale": 1.2,
+     "pose": "berdiri",
+     "specAction": "terkejut-mundur",
+     "xEnd": 150,
+     "moveFrom": 0.1,
+     "moveTo": 0.6
+    },
+    {
+     "spec": "suster",
+     "x": 600,
+     "y": 1620,
+     "cameraScale": 1.24,
+     "pose": "berdiri",
+     "shadow": "hilang",
+     "specAction": "sosok-diam-menatap",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "lemari",
+     "x": 120,
+     "y": 1620,
+     "s": 1.05,
+     "state": {
+      "buka": 0.9,
+      "lit": 0.4
+     }
+    },
+    {
+     "id": "buku-register",
+     "x": 300,
+     "y": 1300,
+     "s": 1.1,
+     "rot": -18,
+     "yEnd": 1560,
+     "state": {
+      "namaTampil": 1,
+      "text": "DAMAR"
+     },
+     "moveFrom": 0.45,
+     "moveTo": 0.75,
+     "ease": "in"
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": true,
+      "panjangM": 1.7
+     }
+    },
+    {
+     "id": "papan-catat",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 1,
+     "state": {
+      "tulisan": 0.8
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 4.302
+  },
+  {
+   "background": "kebun-pohon",
+   "camera": "tracking",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.05,
+    "toScale": 1.16
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "pohonUtama": "tanpa",
+    "vegetasi": "tanpa",
+    "pagar": "besi",
+    "lit": 0
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 760,
+     "y": 1620,
+     "cameraScale": 1.15,
+     "pose": "berdiri",
+     "specAction": "lari",
+     "flip": true,
+     "xEnd": 380,
+     "moveFrom": 0.05,
+     "moveTo": 0.85
+    },
+    {
+     "spec": "pak-wiryo",
+     "x": 300,
+     "y": 1620,
+     "cameraScale": 1.1,
+     "pose": "berdiri",
+     "specAction": "diam-bernapas"
+    }
+   ],
+   "props": [
+    {
+     "id": "gedung-rs",
+     "x": 560,
+     "y": 1620,
+     "s": 0.82,
+     "state": {
+      "wM": 9.5,
+      "lit": 0.175,
+      "jendelaMenyala": 2,
+      "text": "RUMAH SAKIT CAKRA HUSADA"
+     }
+    },
+    {
+     "id": "gerbang-kampung",
+     "x": 300,
+     "y": 1620,
+     "s": 0.8,
+     "state": {
+      "text": "CAKRA HUSADA",
+      "wM": 4.2,
+      "lit": 0.4
+     }
+    },
+    {
+     "id": "kabut-tanah",
+     "x": 540,
+     "y": 1620,
+     "s": 1.0,
+     "state": {
+      "w": 1200,
+      "density": 0.8
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    },
+    {
+     "id": "tongkat",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 1
+    },
+    {
+     "id": "oil-lamp",
+     "x": 0,
+     "s": 0.9,
+     "attach": "tangan-jauh",
+     "attachTo": 1
+    }
+   ],
+   "threats": [],
+   "durationSec": 7.681
+  },
+  {
+   "background": "kebun-pohon",
+   "camera": "push-in",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.16,
+    "toScale": 1.3
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "pohonUtama": "tanpa",
+    "vegetasi": "tanpa",
+    "pagar": "besi",
+    "lit": 0
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 430,
+     "y": 1620,
+     "cameraScale": 1.15,
+     "pose": "berdiri",
+     "specAction": "berhenti-mendadak",
+     "progressFrom": 0.05,
+     "progressTo": 0.4
+    },
+    {
+     "spec": "pak-wiryo",
+     "x": 700,
+     "y": 1620,
+     "cameraScale": 1.12,
+     "pose": "berdiri",
+     "specAction": "menunjuk",
+     "flip": true,
+     "progressFrom": 0.2,
+     "progressTo": 0.65
+    }
+   ],
+   "props": [
+    {
+     "id": "gedung-rs",
+     "x": 560,
+     "y": 1620,
+     "s": 0.82,
+     "state": {
+      "wM": 9.5,
+      "lit": 0.0525,
+      "jendelaMenyala": 2,
+      "text": "RUMAH SAKIT CAKRA HUSADA"
+     }
+    },
+    {
+     "id": "kabut-tanah",
+     "x": 540,
+     "y": 1620,
+     "s": 1.0,
+     "state": {
+      "w": 1200,
+      "density": 0.8
+     }
+    },
+    {
+     "id": "senter",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "state": {
+      "nyala": 1,
+      "getar": false,
+      "panjangM": 1.7
+     }
+    },
+    {
+     "id": "tongkat",
+     "x": 0,
+     "s": 1.0,
+     "attach": "tangan-dekat",
+     "attachTo": 1
+    },
+    {
+     "id": "oil-lamp",
+     "x": 0,
+     "s": 0.9,
+     "attach": "tangan-jauh",
+     "attachTo": 1
+    }
+   ],
+   "threats": [],
+   "durationSec": 7.932
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "kamera-masuk",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.0,
+    "toScale": 1.18
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": "kayu",
+     "meja": false,
+     "foto": "tanpa",
+     "jam": true,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "duduk"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 250,
+     "y": 1620,
+     "cameraScale": 1.05,
+     "pose": "berdiri",
+     "specAction": "diam-bernapas"
+    }
+   ],
+   "props": [
+    {
+     "id": "ranjang",
+     "x": 300,
+     "y": 1620,
+     "s": 1.0,
+     "state": {
+      "blanket": true
+     }
+    },
+    {
+     "id": "jam-dinding",
+     "x": 850,
+     "y": 740,
+     "s": 1.15,
+     "state": {
+      "hour": 2,
+      "minute": 13
+     }
+    },
+    {
+     "id": "tas",
+     "x": 700,
+     "y": 1620,
+     "s": 1.25
+    },
+    {
+     "id": "bel-perawat",
+     "x": 700,
+     "y": 1330,
+     "s": 0.8,
+     "state": {
+      "dering": 0.3,
+      "kabelPutus": false
+     },
+     "yEnd": 1240,
+     "moveFrom": 0.5,
+     "moveTo": 0.9
+    }
+   ],
+   "threats": [],
+   "durationSec": 10.582
+  },
+  {
+   "background": "interior-kamar",
+   "camera": "push-in",
+   "cameraOptions": {
+    "focusX": 50,
+    "focusY": 64,
+    "fromScale": 1.18,
+    "toScale": 1.45
+   },
+   "bgOptions": {
+    "waktu": "malam",
+    "lit": 0.25,
+    "interior": {
+     "ranjang": "kayu",
+     "meja": false,
+     "foto": "tanpa",
+     "jam": true,
+     "sesaji": false,
+     "pintu": "tanpa",
+     "jendela": "tanpa",
+     "tirai": false,
+     "lampu": "duduk"
+    },
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    }
+   },
+   "characters": [
+    {
+     "spec": "damar",
+     "x": 220,
+     "y": 1620,
+     "cameraScale": 1.0,
+     "pose": "berdiri",
+     "specAction": "menoleh-kanan",
+     "progressFrom": 0.3,
+     "progressTo": 0.7
+    }
+   ],
+   "props": [
+    {
+     "id": "tas",
+     "x": 640,
+     "y": 1620,
+     "s": 1.5
+    },
+    {
+     "id": "bel-perawat",
+     "x": 640,
+     "y": 1220,
+     "s": 1.0,
+     "state": {
+      "dering": 1,
+      "kabelPutus": false
+     }
+    },
+    {
+     "id": "papan-nama-pasien",
+     "x": 640,
+     "y": 1310,
+     "s": 1.25,
+     "state": {
+      "text": "DAMAR",
+      "sub": "RUANG 13"
+     }
+    }
+   ],
+   "threats": [],
+   "durationSec": 13.401
+  }
+ ],
+ "subtitles": [
+  {
+   "speaker": "NARATOR",
+   "text": "Jangan jawab bel ruang tiga belas.",
+   "fromSec": 0.0,
+   "durationSec": 5.08
+  },
+  {
+   "speaker": "NARATOR",
+   "text": "Rumah Sakit Cakra Husada ditutup sejak sembilan delapan. Besok gedungnya dirubuhkan.",
+   "fromSec": 5.08,
+   "durationSec": 7.56
+  },
+  {
+   "speaker": "PAK WIRYO",
+   "text": "Ambil buku registernya, Mas. Tapi kalau bel lantai tiga bunyi, jangan dijawab. Jangan masuk.",
+   "fromSec": 12.64,
+   "durationSec": 6.16
+  },
+  {
+   "speaker": "NARATOR",
+   "text": "Damar harus mengambil buku register pasien malam ini juga. Besok, semua arsip ikut hancur.",
+   "fromSec": 18.8,
+   "durationSec": 7.48
+  },
+  {
+   "speaker": "DAMAR",
+   "text": "Ruang arsipnya di lantai dua, kan, Pak?",
+   "fromSec": 26.28,
+   "durationSec": 2.69
+  },
+  {
+   "speaker": "PAK WIRYO",
+   "text": "Iya. Tangga tengah. Lantai tiga sudah diputus kabelnya sejak gedung ditutup.",
+   "fromSec": 28.97,
+   "durationSec": 5.52
+  },
+  {
+   "speaker": "NARATOR",
+   "text": "Di tangga tengah, bel itu bunyi lagi. Padahal kabel lantai tiga sudah diputus dua puluh delapan tahun.",
+   "fromSec": 34.49,
+   "durationSec": 9.3
+  },
+  {
+   "speaker": "DAMAR",
+   "text": "Pak? Bapak yang bunyikan belnya?",
+   "fromSec": 43.79,
+   "durationSec": 2.76
+  },
+  {
+   "speaker": "SUSTER",
+   "text": "Damar...",
+   "fromSec": 46.55,
+   "durationSec": 1.6
+  },
+  {
+   "speaker": "NARATOR",
+   "text": "Buku registernya ternyata dikunci di lemari lantai tiga. Dan kuncinya tergantung di pintu yang tidak ada di denah.",
+   "fromSec": 48.15,
+   "durationSec": 8.26
+  },
+  {
+   "speaker": "DAMAR",
+   "text": "Ruang tiga belas? Di denah nggak ada...",
+   "fromSec": 56.41,
+   "durationSec": 3.93
+  },
+  {
+   "speaker": "DAMAR",
+   "text": "Iya, sebentar!",
+   "fromSec": 60.34,
+   "durationSec": 2.09
+  },
+  {
+   "speaker": "NARATOR",
+   "text": "Di dalam, ruangannya bersih. Ranjangnya rapi. Jam dindingnya berhenti di jam dua lewat tiga belas.",
+   "fromSec": 62.43,
+   "durationSec": 9.17
+  },
+  {
+   "speaker": "DAMAR",
+   "text": "Ini... masih dipakai?",
+   "fromSec": 71.6,
+   "durationSec": 2.19
+  },
+  {
+   "speaker": "SUSTER",
+   "text": "Pasien berikutnya sudah menjawab belnya.",
+   "fromSec": 73.79,
+   "durationSec": 2.99
+  },
+  {
+   "speaker": "NARATOR",
+   "text": "Damar membuka buku register itu. Nama terakhir ditulis malam gedung ini ditutup.",
+   "fromSec": 76.78,
+   "durationSec": 6.42
+  },
+  {
+   "speaker": "DAMAR",
+   "text": "Pasien Ruang tiga belas... belum pulang.",
+   "fromSec": 83.2,
+   "durationSec": 4.01
+  },
+  {
+   "speaker": "NARATOR",
+   "text": "Di bawahnya, ada nama baru. Ditulis dengan tinta yang masih basah. Namanya sendiri.",
+   "fromSec": 87.21,
+   "durationSec": 10.512
+  },
+  {
+   "speaker": "NARATOR",
+   "text": "Di kaki ranjang, papan nama pasiennya sudah terpasang.",
+   "fromSec": 97.722,
+   "durationSec": 7.161
+  },
+  {
+   "speaker": "SUSTER",
+   "text": "Silakan berbaring. Belnya sudah Bapak jawab.",
+   "fromSec": 104.883,
+   "durationSec": 5.842
+  },
+  {
+   "speaker": "DAMAR",
+   "text": "Saya bukan pasien di sini!",
+   "fromSec": 110.725,
+   "durationSec": 4.302
+  },
+  {
+   "speaker": "NARATOR",
+   "text": "Damar lari menuruni tangga. Pak Wiryo menunggu di gerbang, seperti sudah tahu.",
+   "fromSec": 115.027,
+   "durationSec": 7.681
+  },
+  {
+   "speaker": "PAK WIRYO",
+   "text": "Sudah dijawab, ya, Mas? Dulu yang jaga malam juga menjawab. Namanya masih di buku itu.",
+   "fromSec": 122.708,
+   "durationSec": 7.932
+  },
+  {
+   "speaker": "NARATOR",
+   "text": "Gedungnya sudah dirubuhkan. Tapi tiap jam dua lewat tiga belas, bel itu masih bunyi, dari dalam ransel Damar.",
+   "fromSec": 130.64,
+   "durationSec": 10.582
+  },
+  {
+   "speaker": "NARATOR",
+   "text": "Kalau bel itu memanggil namamu, kamu jawab atau kamu diam? Kirim ke teman yang berani jaga malam sendirian.",
+   "fromSec": 141.222,
+   "durationSec": 13.401
+  }
+ ]
+}

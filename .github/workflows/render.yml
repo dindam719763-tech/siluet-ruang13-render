@@ -1,0 +1,39 @@
+name: Render Ruang 13
+on: workflow_dispatch
+jobs:
+  chunk:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0,1,2,3,4,5,6,7,8,9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - run: npm install --no-audit --no-fund
+      - name: Render chunk
+        run: |
+          TOTAL=$(node -e "const ep=require('./episode.json');console.log(Math.round(ep.scenes.reduce((a,s)=>a+s.durationSec,0)*30))")
+          PER=$(( (TOTAL + 9) / 10 ))
+          START=$(( ${{ matrix.chunk }} * PER ))
+          END=$(( START + PER - 1 ))
+          if [ $END -ge $TOTAL ]; then END=$(( TOTAL - 1 )); fi
+          echo "frames $START-$END of $TOTAL"
+          npx remotion render src/index.tsx Ruang13 out/chunk-${{ matrix.chunk }}.mp4 --frames=$START-$END --concurrency=1 --codec=h264 --crf=18
+      - uses: actions/upload-artifact@v4
+        with: {name: chunk-${{ matrix.chunk }}, path: out/chunk-${{ matrix.chunk }}.mp4, retention-days: 7}
+  combine:
+    needs: chunk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: chunks}
+      - name: Concat
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          for i in 0 1 2 3 4 5 6 7 8 9; do echo "file 'chunks/chunk-$i/chunk-$i.mp4'"; done > list.txt
+          ffmpeg -y -f concat -safe 0 -i list.txt -c copy -movflags +faststart ruang13-master.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 ruang13-master.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: ruang13-master, path: ruang13-master.mp4, retention-days: 7}

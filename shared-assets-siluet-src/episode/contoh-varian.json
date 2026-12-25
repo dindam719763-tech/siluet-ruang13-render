@@ -1,0 +1,397 @@
+{
+ "handle": "@siluetmalamstories",
+ "hook": "Jangan memakai tempat yang sama dua kali.",
+ "region": "parameterisasi library 2026-12-19",
+ "scenes": [
+  {
+   "background": "pendapa-kelir",
+   "bgOptions": {
+    "arsitektur": {
+     "atap": "joglo",
+     "dinding": "papan"
+    },
+    "lit": 1,
+    "papanNama": "PENDAPA DALANG",
+    "papanNamaPosisi": "tengah",
+    "pendapa": {
+     "eksterior": true,
+     "gamelan": true,
+     "kelir": "tengah",
+     "tiang": 4
+    },
+    "shadow": "dua",
+    "vegetasi": "semak",
+    "waktu": "malam"
+   },
+   "camera": "kamera-masuk",
+   "cameraOptions": {
+    "foreground": "daun",
+    "fromScale": 0.72,
+    "rackFocus": true,
+    "toScale": 1.12
+   },
+   "characters": [
+    {
+     "handMode": "grip",
+     "headStyle": "blangkon",
+     "look": -1,
+     "outfit": "sarung",
+     "pose": "duduk-bersila",
+     "variant": "mbah",
+     "x": 850
+    }
+   ],
+   "durationSec": 4
+  },
+  {
+   "background": "pendapa-kelir",
+   "bgOptions": {
+    "lit": 0.9,
+    "pendapa": {
+     "gamelan": true,
+     "kelir": "kiri",
+     "tiang": 2
+    },
+    "shadow": "arjuna"
+   },
+   "camera": "tracking",
+   "cameraOptions": {
+    "fromScale": 1.12,
+    "toScale": 1.3,
+    "trackX": -120
+   },
+   "characters": [
+    {
+     "handMode": "grip",
+     "headStyle": "blangkon",
+     "look": -1,
+     "outfit": "sarung",
+     "pose": "duduk-bersila",
+     "variant": "mbah",
+     "x": 700
+    }
+   ],
+   "durationSec": 4
+  },
+  {
+   "background": "interior-kamar",
+   "bgOptions": {
+    "arsitektur": {
+     "dinding": "papan",
+     "lantai": "papan"
+    },
+    "doorOpen": 0.15,
+    "interior": {
+     "foto": "keluarga",
+     "fotoBesar": true,
+     "jam": false,
+     "jendela": "kiri",
+     "lampu": "duduk",
+     "meja": "meja",
+     "pintu": "kanan",
+     "ranjang": false,
+     "sesaji": true
+    },
+    "lit": 0.75,
+    "waktu": "malam",
+    "windowFigure": 0.85
+   },
+   "camera": "kamera-masuk",
+   "cameraOptions": {
+    "foreground": "bingkai-pintu",
+    "fromScale": 0.8,
+    "toScale": 1.25
+   },
+   "characters": [
+    {
+     "headStyle": "kopiah",
+     "pose": "menunjuk",
+     "shadow": "berbeda",
+     "variant": "laki",
+     "x": 620
+    }
+   ],
+   "durationSec": 4
+  },
+  {
+   "background": "gang-kampung",
+   "bgOptions": {
+    "arsitektur": {
+     "atap": "limasan",
+     "dinding": "bata"
+    },
+    "gang": {
+     "etalaseFoto": true,
+     "jemuran": false,
+     "lebar": "lebar"
+    },
+    "lit": 1,
+    "papanNama": "STUDIO FOTO LAMA",
+    "papanNamaPosisi": "kanan",
+    "waktu": "magrib",
+    "windowFigure": 0.7
+   },
+   "camera": "tracking",
+   "cameraOptions": {
+    "foreground": "daun",
+    "trackX": -160
+   },
+   "characters": [
+    {
+     "headStyle": "spiky",
+     "pose": "pegang-dua",
+     "variant": "pemuda",
+     "x": 430
+    }
+   ],
+   "durationSec": 4,
+   "props": [
+    {
+     "attach": "dua-tangan",
+     "attachTo": 0,
+     "id": "kamera-analog",
+     "s": 0.85,
+     "state": {
+      "strap": true
+     },
+     "x": 0
+    }
+   ]
+  },
+  {
+   "background": "interior-kamar",
+   "bgOptions": {
+    "arsitektur": {
+     "dinding": "bata",
+     "lantai": "semen"
+    },
+    "darkroom": true,
+    "doorOpen": 0,
+    "interior": {
+     "foto": "tanpa",
+     "jam": false,
+     "jendela": "tanpa",
+     "meja": "nampan",
+     "pintu": "kanan",
+     "ranjang": false,
+     "sesaji": false,
+     "taliFoto": true
+    },
+    "lit": 0.9,
+    "papanNama": "KAMAR GELAP",
+    "papanNamaPosisi": "kiri"
+   },
+   "camera": "push-in",
+   "characters": [
+    {
+     "headStyle": "spiky",
+     "pose": "pegang-dua",
+     "variant": "pemuda",
+     "x": 470
+    }
+   ],
+   "durationSec": 4
+  },
+  {
+   "background": "interior-kamar",
+   "bgOptions": {
+    "arsitektur": {
+     "dinding": "anyaman",
+     "lantai": "tanah"
+    },
+    "interior": {
+     "foto": "tanpa",
+     "jam": false,
+     "jendela": "tanpa",
+     "lampu": "tanpa",
+     "meja": "dapur",
+     "pintu": "kiri",
+     "ranjang": "tikar-lantai",
+     "sesaji": false
+    },
+    "lit": 0.85,
+    "waktu": "malam"
+   },
+   "camera": "kamera-masuk",
+   "cameraOptions": {
+    "fromScale": 0.85,
+    "rackFocus": true,
+    "toScale": 1.3
+   },
+   "characters": [
+    {
+     "handMode": "protect",
+     "headStyle": "sanggul",
+     "outfit": "sinjang",
+     "pose": "duduk-bersila",
+     "variant": "perempuan",
+     "x": 500
+    }
+   ],
+   "durationSec": 4,
+   "props": [
+    {
+     "id": "baskom",
+     "s": 0.9,
+     "state": {
+      "ripple": 0.8
+     },
+     "x": 660
+    },
+    {
+     "id": "lilin",
+     "s": 0.9,
+     "state": {
+      "level": 0.6
+     },
+     "x": 660,
+     "y": 1532
+    }
+   ]
+  },
+  {
+   "background": "kebun-pohon",
+   "bgOptions": {
+    "layout": {
+     "flip": true,
+     "skala": 1.12
+    },
+    "lit": 0.8,
+    "makam": {
+     "gerbang": true,
+     "gundukan": 5,
+     "nisan": "patah",
+     "pagar": true
+    },
+    "pagar": "bata",
+    "papanNama": "MAKAM TUA",
+    "papanNamaPosisi": "kiri",
+    "pohonUtama": "beringin",
+    "vegetasi": "bambu",
+    "waktu": "malam"
+   },
+   "camera": "kamera-keluar",
+   "cameraOptions": {
+    "foreground": "daun",
+    "fromScale": 1.3,
+    "toScale": 0.78
+   },
+   "characters": [
+    {
+     "headStyle": "kopiah",
+     "pose": "jalan",
+     "variant": "laki",
+     "x": 470,
+     "xEnd": 650
+    }
+   ],
+   "durationSec": 4,
+   "props": [
+    {
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "id": "lantern",
+     "s": 0.9,
+     "x": 0
+    }
+   ]
+  },
+  {
+   "background": "kuburan-kamboja",
+   "bgOptions": {
+    "bloom": 1,
+    "layout": {
+     "skala": 1.18
+    },
+    "makam": {
+     "gerbang": false,
+     "gundukan": 2,
+     "nisan": "bulat",
+     "pagar": true,
+     "pohon": "kamboja"
+    },
+    "papanNama": "MAKAM KELUARGA",
+    "papanNamaPosisi": "kanan",
+    "vegetasi": "semak",
+    "waktu": "fajar"
+   },
+   "camera": "kamera-masuk",
+   "cameraOptions": {
+    "foreground": "daun",
+    "fromScale": 0.75,
+    "rackFocus": true,
+    "toScale": 1.2
+   },
+   "characters": [
+    {
+     "headStyle": "rambut-panjang",
+     "outfit": "sinjang",
+     "pose": "bawa",
+     "variant": "perempuan",
+     "x": 420
+    }
+   ],
+   "durationSec": 4,
+   "props": [
+    {
+     "attach": "tangan-dekat",
+     "attachTo": 0,
+     "id": "keranjang-bunga",
+     "s": 0.92,
+     "x": 0
+    }
+   ]
+  }
+ ],
+ "subtitles": [
+  {
+   "durationSec": 4,
+   "fromSec": 0,
+   "speaker": "NARATOR",
+   "text": "Wayang: eksterior pendapa + gamelan."
+  },
+  {
+   "durationSec": 4,
+   "fromSec": 4,
+   "speaker": "NARATOR",
+   "text": "Wayang dalam: kelir kiri, tiang dua."
+  },
+  {
+   "durationSec": 4,
+   "fromSec": 8,
+   "speaker": "NARATOR",
+   "text": "Bayangan: foto keluarga besar, tanpa ranjang."
+  },
+  {
+   "durationSec": 4,
+   "fromSec": 12,
+   "speaker": "NARATOR",
+   "text": "Memotret: gang studio foto beretalase."
+  },
+  {
+   "durationSec": 4,
+   "fromSec": 16,
+   "speaker": "NARATOR",
+   "text": "Memotret: kamar gelap denah beda."
+  },
+  {
+   "durationSec": 4,
+   "fromSec": 20,
+   "speaker": "NARATOR",
+   "text": "Lilin: dapur lantai tanah, tungku."
+  },
+  {
+   "durationSec": 4,
+   "fromSec": 24,
+   "speaker": "NARATOR",
+   "text": "Kuburan: beringin, gerbang, nisan patah."
+  },
+  {
+   "durationSec": 4,
+   "fromSec": 28,
+   "speaker": "NARATOR",
+   "text": "Kamboja: kamboja dominan berbunga."
+  }
+ ],
+ "title": "CONTOH SET UNIK 23-28"
+}
