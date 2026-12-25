@@ -1534,12 +1534,12 @@ export const BukuRegister: React.FC<XY & {namaTampil?: number; text?: string}> =
       {/* nama baru muncul bertahap (klip melebar) */}
       {namaTampil > 0 && (<g>
         <clipPath id={clipId}>
-          <rect x="30" y={-H / 2 + 0.60 * H} width={nameW * Math.min(1, namaTampil)} height={0.20 * H} />
+          <rect x="16" y={-H / 2 + 0.60 * H} width={nameW * Math.min(1, namaTampil)} height={0.20 * H} />
         </clipPath>
-        <text x="34" y={-H / 2 + 0.725 * H} fontFamily="Arial" fontStyle="italic"
-          fontWeight="800" fontSize="44" letterSpacing="2" fill="#160f06"
+        <text x="20" y={-H / 2 + 0.725 * H} fontFamily="Arial" fontStyle="italic"
+          fontWeight="800" fontSize="38" letterSpacing="1" fill="#160f06"
           clipPath={`url(#${clipId})`}>{text}</text>
-        <path d={`M34 ${-H / 2 + 0.755 * H} H${34 + nameW * Math.min(1, namaTampil)}`}
+        <path d={`M20 ${-H / 2 + 0.755 * H} H${20 + nameW * Math.min(1, namaTampil)}`}
           stroke="rgba(22,15,6,0.65)" strokeWidth="4" />
       </g>)}
       {/* tepi halaman bawah */}
